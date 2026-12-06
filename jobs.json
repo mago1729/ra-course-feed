@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "items": [
     {
       "id": "pei-head-vet-medicines-authorisation-2026-10",
@@ -195,6 +195,21 @@
       "source": "LinkedIn",
       "why": "Veterinary pharmacovigilance at the German affiliate of the largest animal health company, it asks for a veterinary degree and fluent rather than native German, with hybrid work from Berlin, though part of the role covers quality tasks.",
       "added": "2026-12-01"
+    },
+    {
+      "id": "dechra-senior-principal-scientist-ra-eu-innovation-2026-12",
+      "title": "Senior Principal Scientist, RA EU Innovation",
+      "company": "Dechra Research & Development",
+      "location": "Manchester, United Kingdom (fully remote)",
+      "remote": true,
+      "level": "senior",
+      "lang": "English",
+      "posted": "2026-12-02",
+      "deadline": "",
+      "url": "https://dechra.teamtailor.com/jobs/8835744-senior-principal-scientist-ra-eu-innovation",
+      "source": "company careers page",
+      "why": "A fully remote senior role shaping EU veterinary regulatory strategy with direct EMA and CVMP contact, though the nominal base is the UK so confirm that living in Germany is accepted.",
+      "added": "2026-12-06"
     }
   ]
 }
