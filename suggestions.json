@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "items": [
     {
       "id": "ipi-17193-2027",
@@ -210,6 +210,21 @@
       "why": "Senior regulatory roles must judge whether the efficacy and safety studies in a dossier meet VICH good clinical practice, and this April course fills that gap between your March and May courses.",
       "goal": "ra",
       "added": "2026-11-23"
+    },
+    {
+      "id": "vhs-hh-r15052dsn71-2027-01",
+      "title": "Deutsch C1.2 Intensivkurs",
+      "provider": "Hamburger Volkshochschule",
+      "type": "language",
+      "start": "2027-01-20",
+      "end": "2027-03-10",
+      "format": "in-person",
+      "location": "Hamburg (Barmbek), VHS-Zentrum Deutsch als Fremdsprache Nord, Saarlandstraße 30",
+      "price": "EUR 428; second run 3 May to 17 Jun 2027 (course R15052DSN70, same price)",
+      "url": "https://www.vhs-hamburg.de/kurs/deutsch-c1-2/412421",
+      "why": "This is the next step straight after your C1.1 course ends in January, with 25 morning sessions in Hamburg that finish the C1 level well before your summer 2027 target, and a May run exists if the January one clashes with your exam training.",
+      "goal": "german",
+      "added": "2026-12-07"
     }
   ]
 }
