@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "items": [
     {
       "id": "pei-head-vet-medicines-authorisation-2026-10",
@@ -210,6 +210,21 @@
       "source": "company careers page",
       "why": "A fully remote senior role shaping EU veterinary regulatory strategy with direct EMA and CVMP contact, though the nominal base is the UK so confirm that living in Germany is accepted.",
       "added": "2026-12-06"
+    },
+    {
+      "id": "vaxxinova-ra-manager-autogenous-vaccines-2026-12",
+      "title": "Regulatory Affairs Manager (M/F/D)",
+      "company": "Vaxxinova Autogenous Vaccines GmbH",
+      "location": "Cuxhaven, Germany",
+      "remote": false,
+      "level": "manager",
+      "lang": "English",
+      "posted": "2026-12-08",
+      "deadline": "",
+      "url": "https://vaxxinova.de/wp-content/uploads/2026/12/202612_Regulatory-Affairs-Manager-Cux.pdf",
+      "source": "company careers page (found via LinkedIn)",
+      "why": "You would own regulatory strategy and authority contact for veterinary autogenous vaccines under Regulation 2019/6 and the Tierimpfstoff-Verordnung, reporting to the site director, with home office possible and a DVM welcome.",
+      "added": "2026-12-09"
     }
   ]
 }
