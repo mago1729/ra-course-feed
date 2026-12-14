@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "items": [
     {
       "id": "ipi-17193-2027",
@@ -225,6 +225,21 @@
       "why": "This is the next step straight after your C1.1 course ends in January, with 25 morning sessions in Hamburg that finish the C1 level well before your summer 2027 target, and a May run exists if the January one clashes with your exam training.",
       "goal": "german",
       "added": "2026-12-07"
+    },
+    {
+      "id": "vhs-hh-r15043dos57-2027-02",
+      "title": "Deutsch sprechen, diskutieren, präsentieren (B2 to C1)",
+      "provider": "Hamburger Volkshochschule",
+      "type": "language",
+      "start": "2027-02-15",
+      "end": "2027-04-12",
+      "format": "online",
+      "location": "",
+      "price": "EUR 96 for 6 evenings; Tuesday run 16 Feb to 6 Apr 2027 (course R15043DOS53, same price)",
+      "url": "https://www.vhs-hamburg.de/kurs/deutsch-sprechen-diskutieren-prasentieren/412640",
+      "why": "Six live online evenings that train exactly what spoken C1 needs, such as discussions, presentations and phone calls, and they fit alongside your C1.2 course and your oral exam preparation for very little money.",
+      "goal": "german",
+      "added": "2026-12-14"
     }
   ]
 }
