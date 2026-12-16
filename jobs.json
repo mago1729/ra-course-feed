@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "items": [
     {
       "id": "pei-head-vet-medicines-authorisation-2026-10",
@@ -225,6 +225,21 @@
       "source": "company careers page (found via LinkedIn)",
       "why": "You would own regulatory strategy and authority contact for veterinary autogenous vaccines under Regulation 2019/6 and the Tierimpfstoff-Verordnung, reporting to the site director, with home office possible and a DVM welcome.",
       "added": "2026-12-09"
+    },
+    {
+      "id": "kaesler-labelling-manager-feed-additives-2026-12",
+      "title": "Labelling Manager (m/w/d) (100% remote möglich)",
+      "company": "Kaesler Nutrition GmbH",
+      "location": "Cuxhaven, Germany (up to 100% remote)",
+      "remote": true,
+      "level": "manager",
+      "lang": "German, English",
+      "posted": "",
+      "deadline": "",
+      "url": "https://career.kaesler-nutrition.com/job/Bremerhaven-Labelling-Manager-%28mwd%29-%28100-remote-m%C3%B6glich%29-HB-27572/1350525055/",
+      "source": "company careers page",
+      "why": "Feed additive maker offering a fully remote feed law role on labels and declaration questions, a solid fit for your feed additive regulatory background though it covers labelling rather than authorisation dossiers.",
+      "added": "2026-12-16"
     }
   ]
 }
