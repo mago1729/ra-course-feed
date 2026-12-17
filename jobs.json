@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
     {
       "id": "pei-head-vet-medicines-authorisation-2026-10",
@@ -160,7 +160,7 @@
       "level": "specialist",
       "lang": "English",
       "posted": "2026-11-23",
-      "deadline": "",
+      "deadline": "2026-12-16",
       "url": "https://de.linkedin.com/jobs/view/specialist-regulatory-affairs-flavor-animal-feed-pet-food-m-f-d-at-symrise-ag-4493629095",
       "source": "LinkedIn",
       "why": "EU feed and pet food regulatory work on additives and dossiers, based in Germany with remote work possible within EMEA and only English required.",
@@ -240,6 +240,21 @@
       "source": "company careers page",
       "why": "Feed additive maker offering a fully remote feed law role on labels and declaration questions, a solid fit for your feed additive regulatory background though it covers labelling rather than authorisation dossiers.",
       "added": "2026-12-16"
+    },
+    {
+      "id": "sera-international-ra-manager-2026-12",
+      "title": "International Regulatory Affairs Manager (m/w/d)",
+      "company": "sera Group",
+      "location": "Heinsberg, Germany",
+      "remote": false,
+      "level": "manager",
+      "lang": "German, English",
+      "posted": "2026-12-16",
+      "deadline": "",
+      "url": "https://www.sera.de/de/unternehmen/jobs-karriere/#c24079",
+      "source": "company careers page (also on LinkedIn)",
+      "why": "A manager role running national and international authorisations for pet feed and veterinary medicines, including safety reports with the QPPV, so your vet medicines, feed and pharmacovigilance background all count here.",
+      "added": "2026-12-17"
     }
   ]
 }
