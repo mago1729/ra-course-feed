@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": [
     {
       "id": "pei-head-vet-medicines-authorisation-2026-10",
@@ -255,6 +255,21 @@
       "source": "company careers page (also on LinkedIn)",
       "why": "A manager role running national and international authorisations for pet feed and veterinary medicines, including safety reports with the QPPV, so your vet medicines, feed and pharmacovigilance background all count here.",
       "added": "2026-12-17"
+    },
+    {
+      "id": "msd-senior-specialist-drug-safety-vet-2026-12",
+      "title": "Senior Specialist Drug Safety (m/f/d)",
+      "company": "MSD Animal Health",
+      "location": "Schwabenheim an der Selz, Germany",
+      "remote": false,
+      "level": "specialist",
+      "lang": "English",
+      "posted": "2026-12-18",
+      "deadline": "2027-01-01",
+      "url": "https://jobs.msd.com/gb/en/job/R431616/Senior-Specialist-Drug-Safety-m-f-d",
+      "source": "company careers page",
+      "why": "Hands on veterinary pharmacovigilance at the MSD Animal Health site near Mainz, hybrid and in English only, covering case review, PSURs and signal management, though it is a two year fixed term contract.",
+      "added": "2026-12-19"
     }
   ]
 }
