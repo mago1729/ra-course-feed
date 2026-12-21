@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "items": [
     {
       "id": "ipi-17193-2027",
@@ -40,7 +40,7 @@
       "end": "2027-03-10",
       "format": "online",
       "location": "",
-      "price": "EUR 1,819 (GBP 1,299), full price EUR 2,099; early booking offer until 15 Dec 2026; second date 22 to 23 Sep 2027 (code 17347)",
+      "price": "EUR 1,819 (GBP 1,299), full price EUR 2,099; early booking offer until 12 Jan 2027; second date 22 to 23 Sep 2027 (code 17347)",
       "url": "https://ipi.academy/product/details/2114/a-practical-approach-to-veterinary-vaccine-development-and-registration-in-the-eu",
       "why": "Immunologicals are a distinct part of EU veterinary authorisation, and this spring course adds that dossier knowledge to your regulatory affairs profile.",
       "goal": "ra",
@@ -85,7 +85,7 @@
       "end": "2027-03-09",
       "format": "online",
       "location": "",
-      "price": "EUR 1,819 (GBP 1,299), full price EUR 2,099; early booking offer until 14 Dec 2026; second date 15 to 16 Sep 2027 (code 17323)",
+      "price": "EUR 1,819 (GBP 1,299), full price EUR 2,099; early booking offer until 11 Jan 2027; second date 15 to 16 Sep 2027 (code 17323)",
       "url": "https://ipi.academy/product/details/2211",
       "why": "This two day course gives you the basics of veterinary pharmacovigilance in March, so you get more out of the advanced course in May and build your second competence in order.",
       "goal": "pv",
@@ -240,6 +240,21 @@
       "why": "Six live online evenings that train exactly what spoken C1 needs, such as discussions, presentations and phone calls, and they fit alongside your C1.2 course and your oral exam preparation for very little money.",
       "goal": "german",
       "added": "2026-12-14"
+    },
+    {
+      "id": "lsacademy-vet-qppv-oversight-2027-03",
+      "title": "Veterinary QPPV Oversight: Best Practices to ensure Compliance & Safety",
+      "provider": "LS Academy",
+      "type": "module",
+      "start": "2027-03-08",
+      "end": "2027-03-08",
+      "format": "online",
+      "location": "",
+      "price": "EUR 490 + VAT early-bird until 15 Feb 2027, EUR 620 + VAT standard, EUR 390 + VAT for individuals and freelancers",
+      "url": "https://lsacademy.com/en/productgroup/veterinary-qppv-oversight/",
+      "why": "This four hour afternoon module on how a QPPV oversees the veterinary pharmacovigilance system under Regulation 2019/6 is a cheap, focused step towards QPPV level knowledge for your pharmacovigilance goal, but note it falls on the first day of the IPI introduction course.",
+      "goal": "pv",
+      "added": "2026-12-21"
     }
   ]
 }
