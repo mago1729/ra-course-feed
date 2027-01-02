@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "items": [
     {
       "id": "pei-head-vet-medicines-authorisation-2026-10",
@@ -270,6 +270,21 @@
       "source": "company careers page",
       "why": "Hands on veterinary pharmacovigilance at the MSD Animal Health site near Mainz, hybrid and in English only, covering case review, PSURs and signal management, though it is a two year fixed term contract.",
       "added": "2026-12-19"
+    },
+    {
+      "id": "msd-senior-specialist-quality-ra-friesoythe-2027-01",
+      "title": "Senior Specialist Quality, Regulatory Affairs (m/f/d) – limited to 12 months",
+      "company": "MSD Animal Health (Vet Pharma Friesoythe)",
+      "location": "Friesoythe, Germany",
+      "remote": false,
+      "level": "specialist",
+      "lang": "German, English",
+      "posted": "2026-12-22",
+      "deadline": "2027-01-06",
+      "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/DEU---Niedersachsen---Friesoythe/Senior-Specialist-Quality--Regulatory-Affairs--m-f-d----limited-to-12-months_R432179",
+      "source": "company careers page",
+      "why": "You would own registration filings and updates for veterinary medicines made at this MSD Animal Health site, a hybrid senior role in Germany, but note it is a 12 month contract with a quality share, it asks for fluent German, and applications close on 6 January.",
+      "added": "2027-01-02"
     }
   ]
 }
